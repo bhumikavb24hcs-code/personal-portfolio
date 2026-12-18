@@ -1,0 +1,178 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #dbeafe;
+    color: #222;
+    line-height: 1.6;
+}
+
+/* Navigation */
+header {
+    background: #000;
+    color: white;
+    padding: 15px 5%;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.logo {
+    font-size: 25px;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-size: 18px;
+}
+
+nav a:hover {
+    color: #60a5fa;
+}
+
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+textarea:focus-visible {
+    outline: 3px solid #f59e0b;
+    outline-offset: 3px;
+}
+
+/* Sections */
+section {
+    padding: 65px 10%;
+    scroll-margin-top: 15px;
+}
+
+section h2 {
+    font-size: 30px;
+    color: #172554;
+    margin-bottom: 20px;
+}
+
+/* Home */
+.hero {
+    text-align: center;
+    padding-top: 110px;
+    padding-bottom: 110px;
+}
+
+.hero h2 {
+    font-size: 38px;
+}
+
+.hero p {
+    max-width: 650px;
+    margin: 15px auto;
+}
+
+.btn {
+    display: inline-block;
+    background: #172554;
+    color: white;
+    padding: 12px 25px;
+    margin-top: 20px;
+    text-decoration: none;
+    border-radius: 6px;
+}
+
+/* Cards */
+.skills-container,
+.projects-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.card {
+    background: white;
+    padding: 25px;
+    border-radius: 10px;
+    flex: 1 1 200px;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.08);
+}
+
+/* Contact */
+form {
+    max-width: 600px;
+}
+
+label {
+    display: block;
+    margin: 15px 0 5px;
+    font-weight: bold;
+}
+
+input,
+textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #777;
+    border-radius: 5px;
+    font: inherit;
+}
+
+button {
+    margin-top: 20px;
+    padding: 12px 25px;
+    background: #172554;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+/* Footer */
+footer {
+    background: black;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+/* Mobile */
+@media (max-width: 600px) {
+    nav {
+        flex-direction: column;
+    }
+
+    nav ul {
+        justify-content: center;
+        gap: 15px;
+    }
+
+    nav a {
+        font-size: 15px;
+    }
+
+    section {
+        padding: 40px 6%;
+    }
+
+    .hero h2 {
+        font-size: 28px;
+    }
+}

@@ -1,0 +1,169 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+          content="Personal portfolio of a web developer. Explore my skills, projects and contact information.">
+
+    <meta name="keywords"
+          content="Web Developer, HTML, CSS, JavaScript, React, Portfolio">
+
+    <meta name="author" content="Your Name">
+
+    <meta name="robots" content="index, follow">
+
+    <title>My Portfolio | Web Developer</title>
+
+    <link rel="stylesheet" href="./style.css">
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header role="banner">
+        <nav aria-label="Main navigation">
+            <h1>My Portfolio</h1>
+
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Main Content -->
+    <main id="main-content">
+
+        <!-- Home Section -->
+        <section id="home" aria-labelledby="home-title">
+            <h2 id="home-title">Hello, I'm a Web Developer</h2>
+
+            <p>
+                Welcome to my personal portfolio website.
+                I create modern and responsive websites
+                using HTML, CSS and JavaScript.
+            </p>
+
+            <a href="#contact">Contact Me</a>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" aria-labelledby="about-title">
+            <h2 id="about-title">About Me</h2>
+
+            <p>
+                I am a passionate web developer interested
+                in building user-friendly and accessible
+                websites.
+            </p>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills" aria-labelledby="skills-title">
+            <h2 id="skills-title">My Skills</h2>
+
+            <ul>
+                <li>HTML5</li>
+                <li>CSS3</li>
+                <li>JavaScript</li>
+                <li>React</li>
+            </ul>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" aria-labelledby="projects-title">
+            <h2 id="projects-title">My Projects</h2>
+
+            <article>
+                <h3>Portfolio Website</h3>
+                <p>A responsive personal portfolio website.</p>
+            </article>
+
+            <article>
+                <h3>Student Management System</h3>
+                <p>A web application to manage student records.</p>
+            </article>
+
+            <article>
+                <h3>Weather Application</h3>
+                <p>An application that displays weather information.</p>
+            </article>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" aria-labelledby="contact-title">
+            <h2 id="contact-title">Contact Me</h2>
+
+            <form id="contactForm">
+
+                <div>
+                    <label for="name">Full Name</label>
+                    <input
+                        type="text"
+                        id="name"
+                        name="name"
+                        autocomplete="name"
+                        required
+                        aria-required="true"
+                    >
+                </div>
+
+                <div>
+                    <label for="email">Email Address</label>
+                    <input
+                        type="email"
+                        id="email"
+                        name="email"
+                        autocomplete="email"
+                        required
+                        aria-required="true"
+                    >
+                </div>
+
+                <div>
+                    <label for="subject">Subject</label>
+                    <input
+                        type="text"
+                        id="subject"
+                        name="subject"
+                        required
+                    >
+                </div>
+
+                <div>
+                    <label for="message">Your Message</label>
+                    <textarea
+                        id="message"
+                        name="message"
+                        rows="5"
+                        required
+                    ></textarea>
+                </div>
+
+                <button type="submit">Send Message</button>
+
+                <p id="formStatus"
+                   role="status"
+                   aria-live="polite"></p>
+
+            </form>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer role="contentinfo">
+        <p>&copy; 2026 My Portfolio. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js" defer></script>
+
+</body>
+</html>

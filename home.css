@@ -1,0 +1,297 @@
+
+/* =================================
+   GENERAL STYLING
+================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #dbeafe;
+    color: #222;
+    line-height: 1.6;
+}
+
+/* =================================
+   HEADER AND NAVIGATION
+================================= */
+
+header {
+    background-color: #000000;
+    color: white;
+    padding: 18px 5%;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.logo {
+    font-size: 26px;
+    color: white;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+nav ul li a {
+    color: white;
+    text-decoration: none;
+    font-size: 17px;
+    transition: 0.3s;
+}
+
+nav ul li a:hover {
+    color: #60a5fa;
+}
+
+/* =================================
+   KEYBOARD ACCESSIBILITY
+================================= */
+
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+textarea:focus-visible {
+    outline: 3px solid #f59e0b;
+    outline-offset: 3px;
+}
+
+/* =================================
+   COMMON SECTION STYLING
+================================= */
+
+section {
+    padding: 65px 10%;
+    scroll-margin-top: 20px;
+}
+
+section h2 {
+    font-size: 30px;
+    color: #172554;
+    margin-bottom: 20px;
+}
+
+/* =================================
+   HOME SECTION
+================================= */
+
+.hero {
+    text-align: center;
+    padding-top: 110px;
+    padding-bottom: 110px;
+}
+
+.hero h2 {
+    font-size: 40px;
+    color: #172554;
+}
+
+.hero p {
+    max-width: 700px;
+    margin: 15px auto;
+    font-size: 18px;
+}
+
+.btn {
+    display: inline-block;
+    background-color: #172554;
+    color: white;
+    padding: 12px 28px;
+    margin-top: 20px;
+    border-radius: 6px;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background-color: #2563eb;
+}
+
+/* =================================
+   ABOUT SECTION
+================================= */
+
+#about {
+    background-color: #eff6ff;
+}
+
+#about p {
+    font-size: 17px;
+    max-width: 850px;
+}
+
+/* =================================
+   SKILLS SECTION
+================================= */
+
+.skills-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.card {
+    background-color: white;
+    padding: 25px;
+    border-radius: 10px;
+    flex: 1 1 200px;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.08);
+    transition: transform 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+.card h3 {
+    color: #172554;
+    margin-bottom: 10px;
+}
+
+/* =================================
+   PROJECTS SECTION
+================================= */
+
+#projects {
+    background-color: #eff6ff;
+}
+
+.projects-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+/* =================================
+   CONTACT SECTION
+================================= */
+
+form {
+    max-width: 600px;
+}
+
+.form-group {
+    margin-bottom: 18px;
+}
+
+label {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 7px;
+}
+
+input,
+textarea {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #777;
+    border-radius: 6px;
+    font-size: 16px;
+    font-family: Arial, sans-serif;
+}
+
+input:focus,
+textarea:focus {
+    border-color: #2563eb;
+}
+
+textarea {
+    resize: vertical;
+}
+
+button {
+    background-color: #172554;
+    color: white;
+    padding: 13px 28px;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background-color: #2563eb;
+}
+
+#status {
+    margin-top: 15px;
+    color: #14532d;
+}
+
+/* =================================
+   FOOTER
+================================= */
+
+footer {
+    background-color: #000000;
+    color: white;
+    text-align: center;
+    padding: 22px;
+}
+
+/* =================================
+   RESPONSIVE DESIGN
+================================= */
+
+@media (max-width: 768px) {
+
+    nav {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    nav ul {
+        justify-content: center;
+        gap: 15px;
+    }
+
+    section {
+        padding: 45px 6%;
+    }
+
+    .hero h2 {
+        font-size: 30px;
+    }
+
+    .hero p {
+        font-size: 16px;
+    }
+}
+
+@media (max-width: 480px) {
+
+    nav ul {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .hero h2 {
+        font-size: 25px;
+    }
+
+    section h2 {
+        font-size: 25px;
+    }
+
+    .card {
+        flex-basis: 100%;
+    }
+}
